@@ -78,10 +78,10 @@
 
 34. Save the completed Fusion 360 design file.
  ## SKETCH
-<img width="1017" height="713" alt="Screenshot 2026-11-23 210420 - Copy" src="https://github.com/user-attachments/assets/daefae0b-1c29-4300-80c7-4d8df040ec10" />
+ <img width="1115" height="907" alt="Screenshot 2026-11-24 105542" src="https://github.com/user-attachments/assets/0af02090-88a2-4853-b480-c58ba1c891a2" />
 
  ## OUTPUT
- <img width="1115" height="907" alt="Screenshot 2026-11-24 105542" src="https://github.com/user-attachments/assets/0af02090-88a2-4853-b480-c58ba1c891a2" />
+<img width="1017" height="713" alt="Screenshot 2026-11-23 210420 - Copy" src="https://github.com/user-attachments/assets/daefae0b-1c29-4300-80c7-4d8df040ec10" />
 
  
  ## RESULT
